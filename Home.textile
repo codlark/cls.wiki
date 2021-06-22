@@ -1,0 +1,15 @@
+Welcome to the brikWork wiki!
+This is just a note for myself right now, lol
+I'm using the textile edit mode, the parser does what I want it to without needing weird hacks like the double space (why)
+
+@this is code@
+
+* asterisk is a list
+* not a dash
+* it in fact can only be an asterisk
+
+h1. first header
+
+h2. second header
+
+p. use @p. @ for paragraphs, check the docs, it has all sorts of utility
