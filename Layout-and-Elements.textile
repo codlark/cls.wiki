@@ -1,7 +1,5 @@
-h1. Layout and Elements
-
 brikWork uses a text file to define a layout and the elements on that layout. This document will list the types of elements as well as the properties that layouts and elements may have.
-Some properties requre number values, such as @width@, these properties can either take a bare number in pixels or a number in inches like so @2in@. Inches are calculated at 300dpi for now, though that will be customizable in the future.
+Some properties require number values, such as @width@, these properties can either take a bare number in pixels or a number in inches like so @2in@. Inches are calculated at 300dpi for now, though that will be customizable in the future.
 Some properties can take a true/false value, such as @italic@ on label, these properties will take one of @true yes on@ for a true value and @false no off@ for a false value. Users will be able to specify additional true and false values in the future.
 Some properties take colors, these can be in the common hex form like @#RRGGBB@, or one of the named svg colors.
 
@@ -10,7 +8,7 @@ h2. Layout Properties
 These properties affect the layout and how assets are generated. This first set op properties are mandatory.
 * @width = NUM@ width of the asset
 * @height = NUM@ height of the asset
-* @name = FILENAME@ - pattern to use for generating names of assets. If no briks are featured @[assetIndex]@ will be added to the begining of the name
+* @name = FILENAME@ - pattern to use for generating names of assets. If no briks are featured @[assetIndex]@ will be added to the beginning of the name
 
 These properties are optional.
 * @output = FOLDER@ - folder to save the assets in. If not present assets will be saved in the current folder
@@ -18,11 +16,11 @@ These properties are optional.
 
 h2. Element Properties
 
-These properties are common to all elements. Unlike layout properties all these properties are optional with sensible defaluts set.
+These properties are common to all elements. Unlike layout properties all these properties are optional with sensible defaults set.
 * @type = TYPE@ - the type of the element, can be one of
 ** @label@ - a text label or box
 ** @image@ - an external image
-** @rect@ - a rectable with optional corner rounding
+** @rect@ - a rectangle with optional corner rounding
 ** @ellipse@ - an ellipse or circle
 ** @circ@ - an easier to spell alias for @ellispse@
 ** @line@ - a line
@@ -40,9 +38,9 @@ Labels have the most properties, all used to customize the appearance of the tex
 * @fontSize = POINTSIZE@ - point size to render the text at
 * @color = COLOR@ - color to render the font with
 * @wordWrap = T/F@ - whether to wrap the text, if false, the text will spill over and be illegible
-* @alignment = HORZ VERT@ - how to allign the text. both @HORZ@ and @VERT@ must be specified
+* @alignment = HORZ VERT@ - how to align the text. both @HORZ@ and @VERT@ must be specified
 ** @HORZ@ is one of @left center right justify@
-** @VERT@ is one of @top middle botom@
+** @VERT@ is one of @top middle bottom@
 * @italic = T/F@ - this and rest of the properties control text decoration
 * @bold = T/F@
 * @overline = T/F@
@@ -51,20 +49,20 @@ Labels have the most properties, all used to customize the appearance of the tex
 
 h3. image
 
-If either of an images @width@ or @height@ is 0 (the defualt for images) then that dimension is set to the image size, while the other dimension is left alone.
-* @source = FILENAME@ - the image file to load in, several filetypes are recognized but png is recomended
-* @keepAspectRatio = T/F@ - whether to keep the aspect ratio when resizeing the image. If true the image will be scaled the same amount in both directions to a size that won't be larger than the smallest of @width@ and @height@, if false the image will be whatever size is specified by @width@ and @height@ reguardless of aspect ratio
+If either of an images @width@ or @height@ is 0 (the default for images) then that dimension is set to the image size, while the other dimension is left alone.
+* @source = FILENAME@ - the image file to load in, several filetypes are recognized but png is recommended
+* @keepAspectRatio = T/F@ - whether to keep the aspect ratio when resizing the image. If true the image will be scaled the same amount in both directions to a size that won't be larger than the smallest of @width@ and @height@, if false the image will be whatever size is specified by @width@ and @height@ regardless of aspect ratio
 
 h2. Shapes
 
 The rest of the elements are shapes, which have certain properties in common. Not all of these properties affect every shape element. Some of these properties will be more meaningful in the future with arbitrary polygons are added.
 * @lineColor = COLOR@ - the color of the line used to draw the shape
 * @lineWidth = NUM@ - the width of the line used to draw the shape, if 0 no line will be draw
-* @lineJoin = JOIN@ - this affects the corners of rectangls when @lineWidth@ is more than 1
+* @lineJoin = JOIN@ - this affects the corners of rectangles when @lineWidth@ is more than 1
 ** @miter@ - a sharp point, the default
 ** @bevel@ - a flattened corner, as if it were sanded
 ** @round@ - a rounded corner
-* @lineCap = CAP@ - this affecte the ends of lines when @lineWidth@ is more than 1
+* @lineCap = CAP@ - this affects the ends of lines when @lineWidth@ is more than 1
 ** @flat@ - no line cap, the default
 ** @square@ - a square cap that extends half @lineWidth@ past the end of the line
 ** @round@ - a round cap like above
@@ -72,3 +70,20 @@ The rest of the elements are shapes, which have certain properties in common. No
 
 
 h3. rect
+
+A rect fills the entirety of its @width@ and @height@ with a rectangle.
+
+* @xRadius = NUM@ - this and @yRadius@ control the rounding of the corners of the rectangle in the x and y directions respectively. By default these are both 0 which is no rounding
+* @yRadius = NUM@
+
+h3. circ and ellipse
+
+Both the circ and ellipse type do the same thing, draw a round shape. The different names are merely to help you keep track of whether a shape is meant to be a circle or ellipse. If @width@ and @height@ are the same a circle will be drawn and if they are different an ellipse will be drawn. This element has no unique properties.
+
+h3. line
+
+A line is a simple line from one point to another. Lines cannot be rotated and any @rotation@ value will be ignored. 
+* @x = NUM@ - this and @y@ define the start point for the line
+* @y = NUM@
+* @x2 = NUM@ - this and @y2@ define the end point for the line
+* @y2 = NUM@
