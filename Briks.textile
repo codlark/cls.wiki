@@ -1,0 +1,24 @@
+Briks are the main programming utility in brikWork. They come in 3 main types, variable briks like @[assetIndex]@ that simply return a value, function briks like @[if| ]@ that process arguments, and 2 macro briks that perform special parsing on their argument.
+
+brik syntax
+
+h2. Variable Briks
+
+h2. Function Briks
+
+extra notes on function brik syntax
+
+h3. String Functions
+
+h3. Comparison Functions
+
+h2. Macro Briks
+
+Macro briks do more processing on their argument. There are currently only 2 right now.
+
+@[/| VALUE ]@ - the expansion brik
+The expansion brik processes escapes and expands them. Normally this is the last step of evaluating a value but this brik lets you do it early. As an example, you can use the expansion brik to dynamically generate brik names
+
+bc. [/| \[ [someBrik] \] ]
+
+Because values are evaluated until there are no more briks, this would end up evaluating a brik with the name of whatever is in @[someBrik]@
