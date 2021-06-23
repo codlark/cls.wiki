@@ -6,30 +6,63 @@ h2. Variable Briks
 
 h2. Function Briks
 
-extra notes on function brik syntax
+Function briks allow you to generate more complex assets than just column briks
 
-h3. text Functions
-String function briks modify text
+h3. String Functions
 
-@[b| TEXT ]@
-This brik is a shortcut for @<b>TEXT</b>@ for labels
+String function briks modify string values
 
-@[capitalize| TEXT ]@
-Capitalize @TEXT@. This uses a dumb algorithm of making the first letter of any word longer than 4 letters, plus the first letter overall, uppercase.
+@[b| STRING ]@
+This brik is a shortcut for @<b>STRING</b>@ for labels
 
-@[dup| TIMES | TEXT ]@
-Duplicate @TEXT@ @TIMES@ times. When evaluating @TEXT@, the brik @[d]@ is set to which duplication this is, so the first time it's 1, the second time it's 2, and the last time it's equal to @TIMES@
+@[capitalize| STRING ]@
+Capitalize @STRING@. This uses a dumb algorithm of making the first letter of any word longer than 4 letters, plus the first letter overall, uppercase.
 
-@[i| TEXT ]@
-This brik is a shortcut for @<i>TEXT</i>@ for labels
+@[dup| TIMES | STRING ]@
+Duplicate @STRING@ @TIMES@ times. When evaluating @STRING@, the brik @[d]@ is set to which duplication this is, so the first time it's 1, the second time it's 2, and the last time it's equal to @TIMES@
 
+@[i| STRING ]@
+This brik is a shortcut for @<i>STRING</i>@ for labels
+
+@[lower| STRING]@
+Convert the entirety of @STRING@ to lowercase
+
+@[substring| STRING | START | LENGTH ]@
+Select a sub string of @STRING@, starting at @START@ for @LENGTH@. The first character of @STRING@ is 1
+
+@[upper| STRING]@
+Convert the entirety of @STRING@ to uppercase
 
 
 h3. Comparison Functions
 
+Comparison function briks manage compare values and return a true/false value for the @[if| ]@ brik, which is also described here
+
+@[eq| LEFT | RIGHT ]@
+Test if @LEFT@ and @RIGHT@ are equal. The arguments can be any type of value
+
+@[if| TEST | TRUE | FALSE ]@
+Returns either @TRUE@ or @FALSE@ depending on @TEST@, which must evaluate to a true/false value. When the first character of @TEST@ is @?@ the rest of the argument will be given to the comparison brik for evaluation
+
+@[in| VALUE | ARGS... ]@
+This macro takes any number of arguments. Test to see if @VALUE@ is equal to any of @ARGS@
+
+@[ne | LEFT | RIGHT ]@
+Test if @LEFT@ and @RIGHT@ are not equal. The arguments can be any type of value
+
 h2. Macro Briks
 
 Macro briks do more processing on their argument. There are currently only 2 right now.
+
+@[?| VALUE ]@ - the comparison brik
+The comparison brik performs numeric comparison. @VALUE@ is evaluated for a comparison operator with either side being the operands, if either operand is not a number parsing will stop as an error
+Valid comparison operators are 
+* @==@ - equal to
+* @!=@ - not equal to
+* @>@ - greater than
+* @>=@ - greater than or equal to
+* @<@ - less than
+* @<=@ - less than or equal to
 
 @[/| VALUE ]@ - the expansion brik
 The expansion brik processes escapes and expands them. Normally this is the last step of evaluating a value but this brik lets you do it early. As an example, you can use the expansion brik to dynamically generate brik names
