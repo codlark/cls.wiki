@@ -7,6 +7,7 @@ brikWork has many moving parts and it's important to keep consistent names for t
 - brikWork app := Any number of apps that run the brikWork engine. Currently only a command line app is available
 - Data := The csv based based data that is used to fill in and customized specific assets made from a layout
 - Element := A portion of a Layout, for example an image
+- Evaluate := To process a value into one that contains no briks or escapes
 - Layout := A template for making Assets. A layout contains data about itself, as well as a number of elements
 - Layout File := A text file containing a definition of a layout
 - Property := A change-able feature of a layout or element, for example @width@ or @rotation@
