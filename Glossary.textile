@@ -12,7 +12,10 @@ brikWork has many moving parts and it's important to keep consistent names for t
 - Layout File := A text file containing a definition of a layout
 - Property := A change-able feature of a layout or element, for example @width@ or @rotation@
 - Value := The assigned contents of a property. In @width = 1in@ the @1in@ is a value
+there are currently three main kinds of value
 
+* String - this is any kind of text
+* Number - this is simply a number, commonly seen as @NUM@ on "Layout and Elements":../Layout-and-Elements
+* True/False - this is a value to represent things that can be in one of two states, commonly seen as @T/F@ on "Layout and Elements":../Layout-and-Elements
 
-- x :=
  
