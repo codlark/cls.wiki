@@ -58,11 +58,11 @@ h2. Shapes
 The rest of the elements are shapes, which have certain properties in common. Not all of these properties affect every shape element. Some of these properties will be more meaningful in the future with arbitrary polygons are added.
 * @lineColor = COLOR@ - the color of the line used to draw the shape
 * @lineWidth = NUM@ - the width of the line used to draw the shape, if 0 no line will be draw
-* @lineJoin = JOIN@ - this affects the corners of rectangles when @lineWidth@ is more than 1
+* @lineJoin = JOIN@ - this affects the corners of rectangles when @lineWidth@ is more than 1. @JOIN@ is one of
 ** @miter@ - a sharp point, the default
 ** @bevel@ - a flattened corner, as if it were sanded
 ** @round@ - a rounded corner
-* @lineCap = CAP@ - this affects the ends of lines when @lineWidth@ is more than 1
+* @lineCap = CAP@ - this affects the ends of lines when @lineWidth@ is more than 1. @CAP@ is one of
 ** @flat@ - no line cap, the default
 ** @square@ - a square cap that extends half @lineWidth@ past the end of the line
 ** @round@ - a round cap like above
