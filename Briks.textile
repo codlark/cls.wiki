@@ -11,11 +11,14 @@ extra notes on function brik syntax
 h3. text Functions
 String function briks modify text
 
-@[dup| TIMES | TEXT ]@
-Duplicate TEXT TIMES times. When evaluating TEXT, the brik @[d]@ is set to which duplication this is, so the first time it's 1 the second time it's 2 etc.
-
 @[b| TEXT ]@
 This brik is a shortcut for @<b>TEXT</b>@ for labels
+
+@[capitalize| TEXT ]@
+Capitalize @TEXT@. This uses a dumb algorithm of making the first letter of any word longer than 4 letters, plus the first letter overall, uppercase.
+
+@[dup| TIMES | TEXT ]@
+Duplicate @TEXT@ @TIMES@ times. When evaluating @TEXT@, the brik @[d]@ is set to which duplication this is, so the first time it's 1, the second time it's 2, and the last time it's equal to @TIMES@
 
 @[i| TEXT ]@
 This brik is a shortcut for @<i>TEXT</i>@ for labels
