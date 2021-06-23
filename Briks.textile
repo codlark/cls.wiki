@@ -8,7 +8,19 @@ h2. Function Briks
 
 extra notes on function brik syntax
 
-h3. String Functions
+h3. text Functions
+String function briks modify text
+
+@[dup| TIMES | TEXT ]@
+Duplicate TEXT TIMES times. When evaluating TEXT, the brik @[d]@ is set to which duplication this is, so the first time it's 1 the second time it's 2 etc.
+
+@[b| TEXT ]@
+This brik is a shortcut for @<b>TEXT</b>@ for labels
+
+@[i| TEXT ]@
+This brik is a shortcut for @<i>TEXT</i>@ for labels
+
+
 
 h3. Comparison Functions
 
