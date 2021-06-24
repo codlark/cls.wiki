@@ -1,7 +1,4 @@
 brikWork uses a text file to define a layout and the elements on that layout. This document will list the types of elements as well as the properties that layouts and elements may have.
-Some properties require number values, such as @width@, these properties can either take a bare number in pixels or a number in inches like so @2in@. Inches are calculated at 300dpi for now, though that will be customizable in the future.
-Some properties can take a true/false value, such as @italic@ on label, these properties will take one of @true yes on@ for a true value and @false no off@ for a false value. Users will be able to specify additional true and false values in the future.
-Some properties take colors, these can be in the common hex form like @#RRGGBB@, or one of the named svg colors.
 
 h2. Layout Properties
 
@@ -28,14 +25,14 @@ These properties are common to all elements. Unlike layout properties all these 
 * @y = NUM@ 
 * @width = NUM@ - this and @height@ determine the size of the element
 * @height = NUM@
-* @rotation = ANGLE@ - the rotation of the element
+* @rotation = ANGLE@ - the rotation of the element in degrees
 
 h3. label
 
 Labels have the most properties, all used to customize the appearance of the text.
 * @text = TEXT@ - text to display
 * @fontFamily = FONT@ - the font family to use to render the text
-* @fontSize = POINTSIZE@ - point size to render the text at
+* @fontSize = POINTSIZE@ - the point size of the text
 * @color = COLOR@ - color to render the font with
 * @wordWrap = T/F@ - whether to wrap the text, if false, the text will spill over and be illegible
 * @alignment = HORZ VERT@ - how to align the text. both @HORZ@ and @VERT@ must be specified
