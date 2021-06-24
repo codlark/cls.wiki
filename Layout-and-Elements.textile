@@ -24,7 +24,7 @@ These properties are common to all elements. Unlike layout properties all these 
 ** @ellipse@ - an ellipse or circle
 ** @circ@ - an easier to spell alias for @ellispse@
 ** @line@ - a line
-* @x = NUM@ - this and @y@ determine the upper left corner location of the element
+* @x = NUM@ - this and @y@ determine the upper left corner location of the element. If @center@ is used instead of a number, the element will be centered in that dimension
 * @y = NUM@ 
 * @width = NUM@ - this and @height@ determine the size of the element
 * @height = NUM@
@@ -46,6 +46,16 @@ Labels have the most properties, all used to customize the appearance of the tex
 * @overline = T/F@
 * @underline = T/F@
 * @lineThrough = T/F@
+
+h4. html subset
+
+Because brikWork uses Qt as its rendering engine, you can use a subset of html in the @text@ value, this includes
+* @<b>@ bold text, also usable thru the @[b| ]@ brik
+* @<i>@ italic text, also usable thru the @[i| ]@ brik
+* @<font>@ allows you to change certain font family and the like in the middle of a label
+* @<img>@ places images in the text. When used in conjunction with custom briks this is a convenient way to add icons to text.
+
+This is only some of the tags available, for a fuller explanation of these and more valid html visit the Qt docs for the "Supported HTML Subset":https://doc.qt.io/qt-6/richtext-html-subset.html
 
 h3. image
 
