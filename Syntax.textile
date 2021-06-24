@@ -1,0 +1,39 @@
+brikWork technically uses 3 different parsers at different points of generating assets, each with it's own quirks. For reference, we'll be looking at this example thru out
+
+bc.. [layout]
+width = 2.5in
+height = 3.5in
+name = [name][repeatIndex].png
+output = ./out/
+
+[names]
+res = ./res/
+
+[title]
+type = label
+x = center
+y = .5in
+width = 2.5in
+text = [capitalize| [name] ]
+color = [if| [eq| [name] | werewolf ] | red | black ]
+fontSize = 24
+
+[icon]
+type = image
+x = center
+y = 1.75in
+source = [res][name].png
+
+[data]
+repeat,name
+1,moderator
+2,werefolf
+4,villager
+
+h2. Layout File Parser
+
+The basic structure of the layout file is of a series of sections, each started by a header. Sections include @[layout]@, @[names]@, @[data]@ and element sections. Headers as you can tell
+
+h2. Data Parser
+
+h2. Brik Parser
