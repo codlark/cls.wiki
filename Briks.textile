@@ -28,7 +28,7 @@ This brik is a shortcut for @<b>STRING</b>@ for labels
 Capitalize @STRING@. This uses a dumb algorithm of making the first letter of any word longer than 4 letters, plus the first letter overall, uppercase.
 
 @[dup| TIMES | STRING ]@
-Duplicate @STRING@ @TIMES@ times. When evaluating @STRING@, the brik @[d]@ is set to which duplication this is, so the first time it's 1, the second time it's 2, and the last time it's equal to @TIMES@
+Duplicate @STRING@ @TIMES@ times. When evaluating @STRING@, the brik @[d]@ is set to which duplication this is, so the first time it's @1@, the second time it's @2@, and the last time it's equal to @TIMES@
 
 @[i| STRING ]@
 This brik is a shortcut for @<i>STRING</i>@ for labels
@@ -37,7 +37,7 @@ This brik is a shortcut for @<i>STRING</i>@ for labels
 Convert the entirety of @STRING@ to lowercase
 
 @[substring| STRING | START | LENGTH ]@
-Select a sub string of @STRING@, starting at @START@ for @LENGTH@. The first character of @STRING@ is 1
+Select a sub string of @STRING@, starting at @START@ for @LENGTH@. The first character of @STRING@ is @1@
 
 @[upper| STRING]@
 Convert the entirety of @STRING@ to uppercase
@@ -61,7 +61,7 @@ Test if @LEFT@ and @RIGHT@ are not equal. The arguments can be any type of value
 
 h2. Macro Briks
 
-Macro briks do more processing on their argument. There are currently only 2 right now.
+Macro briks do more processing on their argument. There are currently only 2 right now
 
 @[?| VALUE ]@ - the comparison brik
 The comparison brik performs numeric comparison. @VALUE@ is evaluated for a comparison operator with either side being the operands, if either operand is not a number parsing will stop as an error
