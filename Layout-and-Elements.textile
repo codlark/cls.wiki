@@ -87,7 +87,7 @@ h3. @circ@ and @ellipse@
 
 Both the circ and ellipse type do the same thing, draw a round shape. The different names are merely to help you keep track of whether a shape is meant to be a circle or ellipse. If @width@ and @height@ are the same a circle will be drawn and if they are different an ellipse will be drawn. This element has no unique properties
 
-h3. line
+h3. @line@
 
 A line is a simple line from one point to another. Lines cannot be rotated and any @rotation@ value will be ignored
 * @x = NUM@ - this and @y@ define the start point for the line
