@@ -1,4 +1,4 @@
-brikWork uses a text file to define a layout and the elements on that layout. This document will list the types of elements as well as the properties that layouts and elements may have.
+brikWork uses a text file to define a layout and the elements on that layout. This document will list the types of elements as well as the properties that layouts and elements may have
 
 h2. Layout Properties
 
@@ -27,9 +27,9 @@ These properties are common to all elements. Unlike layout properties all these 
 * @height = NUM@
 * @rotation = ANGLE@ - the rotation of the element in degrees
 
-h3. label
+h3. @label@
 
-Labels have the most properties, all used to customize the appearance of the text.
+Labels have the most properties, all used to customize the appearance of the text
 * @text = TEXT@ - text to display
 * @fontFamily = FONT@ - the font family to use to render the text
 * @fontSize = POINTSIZE@ - the point size of the text
@@ -44,19 +44,19 @@ Labels have the most properties, all used to customize the appearance of the tex
 * @underline = T/F@
 * @lineThrough = T/F@
 
-h4. html subset
+h4. HTML subset
 
-Because brikWork uses Qt as its rendering engine, you can use a subset of html in the @text@ value, this includes
+Because brikWork uses Qt as its rendering engine, you can use a subset of HTML in the @text@ value, this includes
 * @<b>@ bold text, also usable thru the @[b| ]@ brik
 * @<i>@ italic text, also usable thru the @[i| ]@ brik
 * @<font>@ allows you to change certain font family and the like in the middle of a label
 * @<img>@ places images in the text. When used in conjunction with custom briks this is a convenient way to add icons to text.
 
-This is only some of the tags available, for a fuller explanation of these and more valid html visit the Qt docs for the "Supported HTML Subset":https://doc.qt.io/qt-6/richtext-html-subset.html
+This is only some of the tags available, for a fuller explanation of these and more valid HTML visit the Qt docs for the "Supported HTML Subset":https://doc.qt.io/qt-6/richtext-html-subset.html
 
-h3. image
+h3. @image@
 
-If either of an images @width@ or @height@ is 0 (the default for images) then that dimension is set to the image size, while the other dimension is left alone.
+If either of an images @width@ or @height@ is @0@ (the default for images) then that dimension is set to the image size, while the other dimension is left alone.
 * @source = FILENAME@ - the image file to load in, several filetypes are recognized but png is recommended
 * @keepAspectRatio = T/F@ - whether to keep the aspect ratio when resizing the image. If true the image will be scaled the same amount in both directions to a size that won't be larger than the smallest of @width@ and @height@, if false the image will be whatever size is specified by @width@ and @height@ regardless of aspect ratio
 
@@ -64,8 +64,8 @@ h2. Shapes
 
 The rest of the elements are shapes, which have certain properties in common. Not all of these properties affect every shape element. Some of these properties will be more meaningful in the future with arbitrary polygons are added.
 * @lineColor = COLOR@ - the color of the line used to draw the shape
-* @lineWidth = NUM@ - the width of the line used to draw the shape, if 0 no line will be draw
-* @lineJoin = JOIN@ - this affects the corners of rectangles when @lineWidth@ is more than 1. @JOIN@ is one of
+* @lineWidth = NUM@ - the width of the line used to draw the shape, if @lineWidth@ is @0@ no line will be draw
+* @lineJoin = JOIN@ - this affects the corners of rectangles when @lineWidth@ is more than @1@. @JOIN@ is one of
 ** @miter@ - a sharp point, the default
 ** @bevel@ - a flattened corner, as if it were sanded
 ** @round@ - a rounded corner
@@ -76,14 +76,14 @@ The rest of the elements are shapes, which have certain properties in common. No
 * @fillColor = COLOR@ - the color of the shape
 
 
-h3. rect
+h3. @rect@
 
 A rect fills the entirety of its @width@ and @height@ with a rectangle.
 
-* @xRadius = NUM@ - this and @yRadius@ control the rounding of the corners of the rectangle in the x and y directions respectively. By default these are both 0 which is no rounding
+* @xRadius = NUM@ - this and @yRadius@ control the rounding of the corners of the rectangle in the x and y directions respectively. By default these are both @0@ which is no rounding
 * @yRadius = NUM@
 
-h3. circ and ellipse
+h3. @circ@ and @ellipse@
 
 Both the circ and ellipse type do the same thing, draw a round shape. The different names are merely to help you keep track of whether a shape is meant to be a circle or ellipse. If @width@ and @height@ are the same a circle will be drawn and if they are different an ellipse will be drawn. This element has no unique properties.
 
