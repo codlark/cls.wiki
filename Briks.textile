@@ -2,7 +2,7 @@ Briks are the main programming utility in brikWork. They come in 3 main types, v
 
 h2. Variable Briks
 
-The variable briks you'll most likely see are column briks, briks that are filled in by the engine based on the current data row. Here are some others
+The variable briks you'll most likely see are column briks, briks that are filled in by the engine based on the current data rows, and user briks, the briks defined in the @[names]@ section. Here are some others
 
 @[]@ - the empty brik
 This brik intentionally left blank. Use this brik when you don't want to fill in a value or argument and want to make it clear that the blank space is intentional
