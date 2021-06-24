@@ -27,13 +27,39 @@ source = [res][name].png
 [data]
 repeat,name
 1,moderator
-2,werefolf
+2,werewolf
 4,villager
 
 h2. Layout File Parser
 
-The basic structure of the layout file is of a series of sections, each started by a header. Sections include @[layout]@, @[names]@, @[data]@ and element sections. Headers as you can tell
+The basic structure of the layout file is of a series of sections, each started by a header. Sections include @[layout]@, @[names]@, @[data]@ and element sections. Headers as you can tell are square brackets with a name in between, element sections have unique names while the other three sections have those specific names
+Inside @[layout]@ and element sections are property definitions. Properties configure the layout when in @[layout]@ or an element when in an element section. A property definition consists of a property and a value separated by an equals sign. For a full list of properties and a look at values, see "Layout and Elements":../Layout-and-Elements
 
-h2. Data Parser
+h3. @[names]@ section
 
-h2. Brik Parser
+The @[names]@ section allows you to define user "briks":#brik-syntax. These simply return the value assigned to them. Note how the name in the example looks like a property definition.
+
+h3. @[data]@ section
+
+The @[data]@ section holds the rows of data that end up in your assets. Data is in the form of comma separated values, or csv. The first row is the header, which is used as a "brik":#brik-syntax to insert it into your asset. The @[data]@ section must be the last section in the file
+
+h3. Whitespace
+
+In layout definition files newlines separate property definitions, making it an error to put two on a line. Otherwise, spaces and tabs are largely ignored, and are removed when they surround a property or a value.
+
+h2. Brik Syntax
+
+Briks are the programming utility of brikWork, as well as its namesake. Briks exist in values and are marked by square brackets, much like section headers. An explanation of briks can be found in "Briks":../Briks , in short, a brik returns a value, either as a variable brik like @[repeatIndex]@, a column brik like @[name]@ that's filled in by the data, a user brik like @[res]@ which is defined by the user in the @[names]@ section, or as a function brik like @[capitalize| ]@. Like properties and values, spaces and tabs surrounding brik names are ignored. The act of turning a brik into a value is called evaluation
+Function briks have extra syntax over other briks in the form of arguments. Arguments are values that are seen by the underlying code of a brik in order to generate the final returned value, the brik name and arguments are separated by vertical bars, and while brik names are not evaluated the arguments are, thus @[capitalize| [name] ]@ will give us the capitalized forms Moderator, Werewolf, and Villager in the final asset
+
+h3. Escapes
+
+An escape is a means of preventing a part of a value from being evaluated, it "escapes" the parser. brikWork uses the common idiom of using the back slash @\@ as the escape character, with any character after it not have any special value, this can be used to put square brackets in your value with out them being evaluated as briks, or to put spaces at the edge of a value. Escapes known to brikWork are
+
+<table>
+    <tr> <th>Escape</th> <th>Meaning</th> <th>Escape</th> <th>Meaning</th> </tr>
+    <tr> <td>@\n@</td> <td>a new line</td> <td>@\s@</td> <td>a space</td> </tr>
+    <tr> <td>@\t@</td> <td>a tab</td><td>@\|@</td> <td>a vertical bar</td> </tr>
+    <tr> <td>@\[@</td> <td>an opening square bracket</td> <td>@\]@</td> <td>a closing square bracket</td> </tr>
+    <tr> <td>@\\@</td> <td>a literal backslash</td> <td colspan="2">anything else is left untouched s</td> </tr>
+</table>
