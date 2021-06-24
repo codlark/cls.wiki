@@ -19,4 +19,4 @@ A string is any value or other piece of text that isn't one of the above values 
 
 h2. File Paths
 
-The @output@ and @data@ properties of the @[layout]@ section and the @source@ property of images use file paths. Due to backslash being the escape character, use a forward slash @/@ as the path separator even on Windows, they will be properly converted. Any relative paths should begin with @./@ to show they are in the same folder as the layout file
+The @output@ and @data@ properties of the @[layout]@ section and the @source@ property of images use file paths. Due to backslash being the escape character, use a forward slash @/@ as the path separator even on Windows, they will be properly converted. Any relative folders should not begin with a slash or the engine might think they live at the top level of the file system -- C:\ on windows -- but should end with a slash. If you're not sure there's nothing wrong with using the full file path
