@@ -11,8 +11,12 @@ Some properties merely need to know if you want them on or off, such as @underli
 
 h2. Colors
 
-Currently colors in brikWork exist in a rather rudimentary state, they can either be in hex color codes like @#ff00ff@ or they can be one of the named svg colors, which are highly suitable for reaching simple colors like black and white, or for testing. In a future update colors will be more robust, such as the ability to specify colors in hue-saturation-value and the ability to specify transparency
+Currently colors in brikWork exist in a rather rudimentary state, they can either be in hex color codes like @#ff00ff@ or they can be one of the named SVG colors, which are highly suitable for reaching simple colors like black and white, or for testing. In a future update colors will be more robust, such as the ability to specify colors in hue-saturation-value and the ability to specify transparency
 
 h2. Strings
 
 A string is any value or other piece of text that isn't one of the above values types, such as the @source@ property on image elements. Some properties further restrict the allowed values of strings, which are detailed in their entry on "Layout and Elements":../Layout-and-Elements
+
+h2. File Paths
+
+The @output@ and @data@ properties of the @[layout]@ section and the @source@ property of images use file paths. Due to backslash being the escape character, use a forward slash @/@ as the path separator even on Windows, they will be properly converted. Any relative paths should begin with @./@ to show they are in the same folder as the layout file
