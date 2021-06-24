@@ -5,17 +5,12 @@ brikWork has many moving parts and it's important to keep consistent names for t
 - Brik := A piece of text like @[assetIndex]@ that returns another piece of text. These are like the variables and functions of programming languages
 - brikWork := The engine that turns layout files and data into a set of assets
 - brikWork app := Any number of apps that run the brikWork engine. Currently only a command line app is available
-- Data := The csv based based data that is used to fill in and customized specific assets made from a layout
+- Data := The csv based based data that is used to fill in and customize specific elements of a layout
 - Element := A portion of a Layout, for example an image
 - Evaluate := To process a value into one that contains no briks or escapes
 - Layout := A template for making Assets. A layout contains data about itself, as well as a number of elements
 - Layout File := A text file containing a definition of a layout
 - Property := A change-able feature of a layout or element, for example @width@ or @rotation@
 - Value := The assigned contents of a property. In @width = 1in@ the @1in@ is a value
-there are currently three main kinds of value
-
-* String - this is any kind of text
-* Number - this is simply a number, commonly seen as @NUM@ on "Layout and Elements":../Layout-and-Elements
-* True/False - this is a value to represent things that can be in one of two states, commonly seen as @T/F@ on "Layout and Elements":../Layout-and-Elements
-
+The term value is also used when referring to the data, where it refers to the specific values available as column briks
  
