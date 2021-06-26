@@ -29,6 +29,6 @@ image, title
 ./images/smile.png, smiley face
 
 p. For each row in the data, a new asset will be generated with the data from that row available as a brik with the name of the corresponding header.
-Briks are the main programing utility within values. They can be variables like @[title]@, or they can be functions like @[capitalize| ]@ 
+Briks are the main programing utility within values. Briks can be variables like @[title]@, or they can be functions like @[capitalize| ]@ 
 
-For more in depth information check out any of the pages in the side bar if you have questions post them to the forum on the itch.io page at _ITCH PAGE HERE_
+For more in depth information check out any of the pages in the side bar. If you have questions post them to the forum on the itch.io page at "codlark.itch.io/brikwork":codlark.itch.io/brikwork
