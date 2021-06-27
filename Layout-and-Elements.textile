@@ -8,8 +8,8 @@ These properties affect the layout and how assets are generated. These are manda
 * @name = FILENAME@ - pattern to use for generating names of assets. If no briks are featured @[assetIndex]@ will be added to the beginning of the name
 
 These properties are optional.
-* @output = FOLDER@ - folder to save the assets in. If not present assets will be saved in the current folder
-* @data = FILENAME@ - external file to load data from, if present it overrides the @[data]@ section
+* @output = FOLDER@ - folder to save the assets in. The default behavior is to save the assets in same folder as the layout file
+* @data = FILENAME@ - external file to load data from. The default behavior is to load from the @[data]@ section, if neither the @data@ property nor the @[data]@  section are present only one asset will be set
 
 h2. Element Properties
 
