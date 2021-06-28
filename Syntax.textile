@@ -64,7 +64,7 @@ An escape is a means of preventing a part of a value from being evaluated, it "e
     <tr> <td>@\n@</td> <td>a new line</td> <td>@\s@</td> <td>a space</td> </tr>
     <tr> <td>@\t@</td> <td>a tab</td><td>@\|@</td> <td>a vertical bar</td> </tr>
     <tr> <td>@\[@</td> <td>an opening square bracket</td> <td>@\]@</td> <td>a closing square bracket</td> </tr>
-    <tr> <td>@\\@</td> <td>a literal backslash</td> <td colspan="2">anything else is left untouched s</td> </tr>
+    <tr> <td>@\\@</td> <td>a literal backslash</td> <td colspan="2">anything else is left untouched</td> </tr>
 </table>
 
 
