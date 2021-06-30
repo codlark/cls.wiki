@@ -9,6 +9,7 @@ output = ./out/
 [names]
 res = ./res/
 bloodRed = #a32b1d
+#maybe a little dark, but readability is important
 
 [title]
 type = label
@@ -48,6 +49,10 @@ The @[data]@ section holds the rows of data that end up in your assets. Data is 
 h3. Whitespace
 
 In layout definition files newlines separate property definitions, making it an error to put two on a line. Otherwise, spaces and tabs are largely ignored, and are removed when they surround a property or a value
+
+h3. Comments
+
+A comment is a line that has a pound sign, @#@, for its first character. Everything after the pound sign is ignored, including property definitions. Comments are currently not allowed in the @[data]@ section or an external data file, this is considered a bug
 
 h2. Brik Syntax
 
