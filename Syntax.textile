@@ -34,13 +34,13 @@ repeat,name
 
 h2. Layout File Parser
 
-The basic structure of the layout file is of a series of sections, each started by a header. Sections include @[layout]@, @[names]@, @[data]@ and element sections. Headers as you can tell are square brackets with a name in between. Element sections have unique names while the other three sections have those specific names
+The basic structure of the layout file is of a series of sections, each started by a header. Sections include @[layout]@, @[names]@, @[data]@ and element sections. Headers are square brackets with a name in between. Element sections must have unique names. The @[layout]@, @[names]@, and @[data]@ sections must have those specific names
 
 Inside @[layout]@ and element sections are property definitions. Properties configure the layout when in @[layout]@ or an element when in an element section. A property definition consists of a property and a value separated by an equals sign. For a full list of properties see "Layout and Elements":../Layout-and-Elements and for a look at values see "Values":../Values
 
 h3. @[names]@ section
 
-The @[names]@ section allows you to define user "briks":#brik-syntax. These simply return the value assigned to them. Note how the name in the example looks like a property definition. These are useful for values that will be seen repeatedly such as colors or icons for labels
+The @[names]@ section allows you to define user "briks":#brik-syntax. Note how the name in the example looks like a property definition. These are useful for values that will be seen repeatedly such as colors or icons for labels
 
 h3. @[data]@ section
 
@@ -48,7 +48,7 @@ The @[data]@ section holds the rows of data that end up in your assets. Data is 
 
 h3. Whitespace
 
-In layout definition files newlines separate property definitions, making it an error to put two on a line. Otherwise, spaces and tabs are largely ignored, and are removed when they surround a property or a value
+In layout definition files newlines separate property definitions, making it an error to put two property definitions on a single line. Otherwise, spaces and tabs are largely ignored, and are removed when they surround a property or a value
 
 h3. Comments
 
@@ -56,13 +56,13 @@ A comment is a line that has a pound sign, @#@, for its first character. Everyth
 
 h2. Brik Syntax
 
-Briks are the programming utility of brikWork, as well as its namesake. Briks exist in values and are marked by square brackets, much like section headers. An explanation of briks can be found in "Briks":../Briks , in short, a brik returns a value, either as a variable brik like @[repeatIndex]@, a column brik like @[name]@ that's filled in by the data, a user brik like @[res]@ which is defined by the user in the @[names]@ section, or as a function brik like @[capitalize| ]@. Like properties and values, spaces and tabs surrounding brik names are ignored. The act of turning a brik into a value is called evaluation
+Briks are the programming utility of brikWork, as well as its namesake. Briks exist in values and are marked by square brackets, much like section headers. A brik returns a value, either as a variable brik like @[repeatIndex]@ or as a function brik like @[capitalize| ]@. Variable briks include column briks like @[name]@ which pull values from the data, and user briks like @[res]@ which are defined in the @[names]@ section. Like properties and values, spaces and tabs surrounding brik names are ignored. The act of turning a brik into a value is called evaluation. For a full list of briks provided by brikWork see "Briks":../Briks
 
-Function briks have extra syntax over other briks in the form of arguments. Arguments are values that are seen by the underlying code of a brik in order to generate the final returned value, the brik name and arguments are separated by vertical bars, and while brik names are not evaluated the arguments are, thus @[capitalize| [name] ]@ will give us the capitalized forms Moderator, Werewolf, and Villager in the final asset
+Function briks have extra syntax over other briks in the form of arguments. Arguments are values that are seen by the underlying code of a brik in order to generate the final returned value. The brik name and arguments are separated by vertical bars, and while brik names are not evaluated the arguments are, thus @[capitalize| [name] ]@ will give us the capitalized forms Moderator, Werewolf, and Villager in the final asset
 
 h3. Escapes
 
-An escape is a means of preventing a part of a value from being evaluated, it "escapes" the parser. brikWork uses the common idiom of using the back slash @\@ as the escape character, with any character after it not have any special value, this can be used to put square brackets in your value with out them being evaluated as briks, or to put spaces at the edge of a value. Escapes known to brikWork are
+An escape is a means of preventing a part of a value from being evaluated, it "escapes" the parser. brikWork uses the common idiom of using the back slash @\@ as the escape character, with any character after it not having any special value, this can be used to put square brackets in your value without them being evaluated as briks, or to put spaces at the edge of a value. Escapes known to brikWork are
 
 <table>
     <tr> <th>Escape</th> <th>Meaning</th> <th>Escape</th> <th>Meaning</th> </tr>
