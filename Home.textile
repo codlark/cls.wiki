@@ -32,3 +32,12 @@ p. For each row in the data, a new asset will be generated with the data from th
 Briks are the programing utility within values. Briks can be variables like @[title]@, or they can be functions like @[capitalize| ]@ 
 
 For more in depth information check out any of the pages in the side bar. If you have questions post them to the forum on the itch.io page at "codlark.itch.io/brikwork":codlark.itch.io/brikwork
+
+
+h2. Conventions used in this guide
+
+* Any text meant to be text the user enters in a layout file will have @code styling@ this includes numbers like @0@ and text like @this@
+* Section headers are always presented with their square brackets like @[layout]@
+* Briks are always presented with their square brackets, and functions with their first vertical bar like @[rowIndex]@ and @[if| ]@
+* Property values and function brik arguments are presented in ALL CAPS when being defined like @[lower| STRING ]@
+
