@@ -14,10 +14,3 @@ brikWork has many moving parts and it's important to keep consistent names for t
 - Value := The assigned contents of a property. In @width = 1in@ the @1in@ is a value
 The term value is also used when referring to the data, where it refers to the specific values available as column briks
  
-h2. Conventions used in this guide
-
-* Any text meant to be text the user enters in a layout file will have @code styling@ this includes numbers like @0@ and text like @this@
-* Section headers are always presented with their square brackets like @[layout]@
-* Briks are always presented with their square brackets, and functions with their first vertical bar like @[rowIndex]@ and @[if| ]@
-* Property values and function brik arguments are presented in ALL CAPS when being defined like @[lower| STRING ]@
-
