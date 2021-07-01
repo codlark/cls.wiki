@@ -13,7 +13,7 @@ These properties are optional.
 
 h2. Element Properties
 
-These properties are common to all elements. With the exception of the @type@ property, these are all optional. Below the value name is in @ALL CAPS@ and the default is in @(parentheses)@
+These properties are common to all elements. With the exception of the @type@ property, these are all optional. Below the value name is in @ALL CAPS@
 * @type = TYPE@ - the type of the element, can be one of
 ** @label@ - a text label or box
 ** @image@ - an external image
@@ -29,7 +29,7 @@ These properties are common to all elements. With the exception of the @type@ pr
 
 h3. @label@
 
-Labels have the most properties, all used to customize the appearance of the text
+Labels have the most properties, and are used to customize the appearance of the text
 * @text = TEXT@ - text to display. The default value is no text
 * @fontFamily = FONT@ - the font family to use to render the text. The default value is @Verdana@
 * @fontSize = POINTSIZE@ - the point size of the text. The default value is @18@
@@ -52,11 +52,11 @@ Because brikWork uses Qt as its rendering engine, you can use a subset of HTML i
 * @<font>@ allows you to change the font family in the middle of a label
 * @<img>@ places images in the text. When used in conjunction with custom briks this is a convenient way to add icons to text
 
-This is only some of the tags available, for a fuller explanation of these and more valid HTML, visit the Qt docs for the "Supported HTML Subset":https://doc.qt.io/qt-6/richtext-html-subset.html
+These are only some of the tags available, for a fuller explanation of these and more valid HTML, visit the Qt docs for the "Supported HTML Subset":https://doc.qt.io/qt-6/richtext-html-subset.html
 
 h3. @image@
 
-If either of an images @width@ or @height@ is @0@ (the default for images) then that dimension is set to the image size, while the other dimension is left alone
+If either of an image's @width@ or @height@ is @0@ (the default for images) then that dimension is set to the image size, while the other dimension is left alone
 * @source = FILENAME@ - the image file to load, several filetypes are recognized but png is recommended. The default value is no value
 * @keepAspectRatio = T/F@ - whether to keep the aspect ratio when resizing the image. If true the image will be scaled the same amount in both directions to a size that won't be larger than the smallest of @width@ and @height@, if false the image will be whatever size is specified by @width@ and @height@ regardless of aspect ratio. The default value is @true@
 
